@@ -1,4 +1,4 @@
-__Date:__ Wednesday Thursday 25th 2019
+__Date:__ Thursday 25th 2019
 
 __Europe to Asia session:__ 09:00-12:30 CEST (Stockholm); 14:00-17:30 GMT+7 (Bangkok); 16:00-19:30 JST (Tokyo)
 
