@@ -72,4 +72,7 @@ Time | Topic
 
 ## Participation details
 
-For participating in the steering committee please register for the webinar here.
+For participating in the steering committee please register for the webinar here:
+
+[Americas to Europe session](https://kth-se.zoom.us/webinar/register/2715922292064/WN_yCcbGw4oSPuj8Gooq-rynA)
+[Europe to Asia session](https://kth-se.zoom.us/webinar/register/2715922293131/WN_CN-R8aofQGu33PViZZd2iA)
