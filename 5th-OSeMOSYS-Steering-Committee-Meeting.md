@@ -1,14 +1,27 @@
+## Welcome!
+
+The division of Energy Systems at KTH is pleased to announce that the 5th OSeMOSYS Steering Committee will be held via webinar on June 25th 2020. The committee will discuss and decide upon critical issues related to management and future development of the tool. A brief will be distributed shortly after the meeting. Please find the agenda and registration link below.
+
 __Date:__ Thursday 25th 2019
 
-__Europe to Asia session:__ 09:00-12:30 CEST (Stockholm); 14:00-17:30 GMT+7 (Bangkok); 16:00-19:30 JST (Tokyo)
+__Europe to Asia session:__ 
 
-__Americas to Europe session:__ 15:00-18:00 CEST (Stockholm); 09:00-12:00 EDT (New York); 06:00-09:00 PDT (Vancouver, Canada); 07:00-10:00 (San Jose, Costa Rica)
+Time | Location | Timezone
+--- | --- | ---
+09:00-12:30 | Stockholm, Sweden | CEST
+14:00-17:30 | Bangkok, Thailand | GMT+7
+16:00-19:30 | Tokyo, Japan | JST
+
+__Americas to Europe session:__ 
+
+Time | Location | Timezone
+--- | --- | ---
+15:00-18:00 | Stockholm, Sweden | CEST
+09:00-12:00 | New York, USA | EDT
+07:00-10:00 | San Jose, Costa Rica | 
+06:00-09:00 | Vancouver, Canada | PDT
 
 __Location:__ Zoom webinar
-
-## Welcome note
-
-The division of Energy Systems at KTH is pleased to announce that the 5th OSeMOSYS Steering Committee will be held via webinar on June 25th 2020. The committee will discuss and decide upon critical issues related to management and future development of the tool. A brief will be distributed shortly after the meeting. Please find below the agenda.
 
 ## Agenda
 
