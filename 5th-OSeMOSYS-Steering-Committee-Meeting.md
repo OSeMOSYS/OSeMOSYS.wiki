@@ -33,10 +33,11 @@ Time | Topic
 15:00-15:10 | Welcome and review of Asia/Europe session
 15:10-15:30 | OSeMOSYS: An overview of the tool and its developments in 2019-2020 (Mark Howells and Francesco Gardumi with wider contributions; Americas focus)
 15:30-15:35 | An overview of the topics to be discussed (Will Usher)
-15:35-16:30 | Technical talk: An OSeMOSYS workflow: automation, data standards, otoole and results (Will Usher)
-16:30-17:00 | Community Management (Will chair)
-17:00-17:30 | Academic Excellence & Open issues
-17:30-18:00 | Open discussion: Future pathways for the tool
+15:35-15:50 | (Short) technical talk: An OSeMOSYS workflow - automation, data standards, otoole and results (Will Usher)
+15:50-16:20 | Community Management (Will chair)
+16:20-16:50 | Academic Excellence & Open issues
+16:50-17:00 | Break
+17:00-18:00 | Open discussion: Future pathways for the tool
 
 ### Community Management
 
