@@ -1,6 +1,6 @@
 ## Welcome!
 
-The division of Energy Systems at KTH is pleased to announce that the 5th OSeMOSYS Steering Committee will be held via webinar on June 25th 2020. The committee will discuss and decide upon critical issues related to management and future development of the tool. A brief will be distributed shortly after the meeting. Please find the agenda and registration link below.
+The division of Energy Systems at KTH is pleased to announce that the 5th OSeMOSYS Steering Committee will be held via webinar on June 25th 2020. The committee will discuss and decide upon critical issues related to management and future development of the tool. Please note, we are running two sessions (Europe to Asia and Americas to Europe) with the hope to include as many OSeMOSYS people as possible from around the world. A brief will be distributed shortly after the meetings. Please find the agenda and registration link below.
 
 __Date:__ Thursday 25th 2020
 
