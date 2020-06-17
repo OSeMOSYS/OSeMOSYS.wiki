@@ -30,24 +30,24 @@ __Location:__ Zoom webinar
 Time | Topic
 ---|---
 09:00-09:10 | Welcome
-09:10-09:30 | OSeMOSYS: An overview of the tool and its developments in 2019-2020 (Mark Howells and Francesco Gardumi with wider contributions; Asia focus)
+09:10-09:30 | OSeMOSYS: An overview of the tool and its developments in 2019-2020 (Francesco Gardumi with wider contributions; Asia focus)
 09:30-09:35 | An overview of the topics to be discussed (Will Usher)
 09:35-10:20 | Technical talk: An OSeMOSYS workflow: automation, data standards, otoole and results (Will Usher)
 10:20-10:30 | Break
 10:30-11:30 | Organization of Processes and Resources (Will chair)
-11:30-12:30 | Open discussion: Future pathways for the tool
+11:30-12:30 | Open discussion: Future pathways for the tool (Will chair)
 
 ### Americas to Europe Session
 
 Time | Topic
 ---|---
-15:00-15:10 | Welcome and review of Asia/Europe session
-15:10-15:30 | OSeMOSYS: An overview of the tool and its developments in 2019-2020 (Mark Howells and Francesco Gardumi with wider contributions; Americas focus)
+15:00-15:10 | Welcome and review of Asia/Europe session (Will Usher)
+15:10-15:30 | OSeMOSYS: An overview of the tool and its developments in 2019-2020 (Francesco Gardumi with wider contributions; Americas focus)
 15:30-15:35 | An overview of the topics to be discussed (Will Usher)
 15:35-15:50 | (Short) technical talk: An OSeMOSYS workflow - automation, data standards, otoole and results (Will Usher)
-15:50-16:20 | Community Management (Will chair)
+15:50-16:20 | Community Management (Will Usher)
 16:20-16:30 | Break
-16:30-17:00 | Academic Excellence & Open issues
+16:30-17:00 | Academic Excellence & Open issues (Francesco Gardumi)
 17:00-18:00 | Open discussion: Future pathways for the tool
 
 ### Community Management
