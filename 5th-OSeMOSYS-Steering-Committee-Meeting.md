@@ -34,8 +34,8 @@ Time | Topic
 09:30-09:35 | An overview of the topics to be discussed (Will Usher)
 09:35-10:20 | Technical talk: An OSeMOSYS workflow: automation, data standards, otoole and results (Will Usher)
 10:20-10:30 | Break
-10:30-11:30 | Organization of Processes and Resources (Will chair)
-11:30-12:30 | Open discussion: Future pathways for the tool (Will chair)
+10:30-11:30 | Organization of Processes and Resources (Will Usher)
+11:30-12:30 | Open discussion: Future pathways for the tool (Will Usher)
 
 ### Americas to Europe Session
 
@@ -47,8 +47,8 @@ Time | Topic
 15:35-15:50 | (Short) technical talk: An OSeMOSYS workflow - automation, data standards, otoole and results (Will Usher)
 15:50-16:20 | Community Management (Will Usher)
 16:20-16:30 | Break
-16:30-17:00 | Academic Excellence & Open issues (Francesco Gardumi)
-17:00-18:00 | Open discussion: Future pathways for the tool
+16:30-17:00 | Academic Excellence & Open issues (Francesco Gardumi & Taco Niet)
+17:00-18:00 | Open discussion: Future pathways for the tool (Will Usher)
 
 ### Community Management
 
