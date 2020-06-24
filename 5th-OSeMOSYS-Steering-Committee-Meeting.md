@@ -32,7 +32,7 @@ Time | Topic
 09:00-09:10 | Welcome (Will Usher)
 09:10-09:30 | OSeMOSYS: An overview of the tool and its developments in 2019-2020 (Francesco Gardumi with wider contributions; Asia focus)
 09:30-09:35 | An overview of the topics to be discussed (Will Usher)
-09:35-10:20 | Technical talk: An OSeMOSYS workflow: automation, data standards, otoole and results (Will Usher)
+09:35-10:20 | Technical session: Management of the code, OEPs, Github (Will Usher)
 10:20-10:30 | Break
 10:30-11:30 | Organization of Processes and Resources (Will Usher)
 11:30-12:30 | Open discussion: Future pathways for the tool (Will Usher)
@@ -44,7 +44,7 @@ Time | Topic
 15:00-15:10 | Welcome and review of Asia/Europe session (Will Usher)
 15:10-15:30 | OSeMOSYS: An overview of the tool and its developments in 2019-2020 (Taco Niet with wider contributions; Americas focus)
 15:30-15:35 | An overview of the topics to be discussed (Will Usher)
-15:35-15:50 | (Short) technical talk: An OSeMOSYS workflow - automation, data standards, otoole and results (Will Usher)
+15:35-15:50 | (Short) Technical session: Management of the code, OEPs, Github (Will Usher)
 15:50-16:20 | Community Management (Will Usher)
 16:20-16:30 | Break
 16:30-17:00 | Academic Excellence & Open issues (Francesco Gardumi & Taco Niet)
