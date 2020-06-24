@@ -53,7 +53,7 @@ Time | Topic
 ### Community Management
 
 - Community management: Website, Forum, Manual, Newsletter, Conferences, Events, OpTIMUS, Teaching material
-- Identifying funding resources for community support and organisation (Mark)
+- Identifying funding resources for community support and organisation
 - Identify incentives for people to become active members of the community
 
 ### Organization of Processes and Resources
