@@ -29,7 +29,7 @@ __Location:__ Zoom webinar
 
 Time | Topic
 ---|---
-09:00-09:10 | Welcome
+09:00-09:10 | Welcome (Will Usher)
 09:10-09:30 | OSeMOSYS: An overview of the tool and its developments in 2019-2020 (Francesco Gardumi with wider contributions; Asia focus)
 09:30-09:35 | An overview of the topics to be discussed (Will Usher)
 09:35-10:20 | Technical talk: An OSeMOSYS workflow: automation, data standards, otoole and results (Will Usher)
