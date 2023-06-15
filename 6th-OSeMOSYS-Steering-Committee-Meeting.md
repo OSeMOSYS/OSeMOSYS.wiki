@@ -8,8 +8,6 @@ __Time:__ 13:00 Central European Summer Time
 
 ## Agenda
 
-### Europe to Asia Session
-
 Time | Topic
 ---|---
 13:00-13:10 | Welcome & overview of the topics to be discussed (Will Usher)
