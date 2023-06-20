@@ -16,8 +16,19 @@ Time | Topic
 14:30-14:45 | Break
 14:45-15:15 | Community Management (Will Usher)
 15:15-15:45 | Organization of Processes and Resources (Will Usher)
-15:45-16:15 | Academic Excellence & Open issues (Francesco Gardumi & Taco Niet)
+15:45-16:15 | Academic Excellence & Open issues (Francesco Gardumi & Trevor Barnes)
 16:15-17:00 | Open discussion: Future pathways for the tool (Will Usher)
+
+### OSeMOSYS Developments
+
+Contributions invited from:
+
+- Francesco Gardumi (KTH)
+- Tom Alfstad (UN DESA)
+- Trevor Barnes (SFU)
+- Prof. Sarjiya (Universitas Gadjah Mada, Indonesia)
+- Ioannis Pappis (SE4ALL)
+
 
 ### Community Management
 
@@ -38,6 +49,9 @@ Time | Topic
 - Data Licensing and Copyright issues
 
 ### Future pathways for the tool
+
+- Development of the User Interface
+
 
 ## Participation details
 
