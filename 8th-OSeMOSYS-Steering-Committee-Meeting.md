@@ -35,6 +35,7 @@ Contributions invited from:
 - Community management: Website, Forum, Manual, Newsletter, Conferences, Events, OpTIMUS, Teaching material
 - Identifying funding resources for community support and organisation
 - Identify incentives for people to become active members of the community
+- Community roles: We have several roles, held by one or more people: (1) users of the outputs; (2) analysts (who generate models to develop papers and policy support info); (3) developers who change code and workflows; (4) trainers and teachers. Support for each role is being set up.
 
 ### Organization of Processes and Resources
 
