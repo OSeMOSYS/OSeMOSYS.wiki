@@ -26,9 +26,9 @@ Contributions invited from:
 - Francesco Gardumi (KTH)
 - Tom Alfstad (UN DESA)
 - Trevor Barnes (SFU)
+- Fernando Plazas ()
 - Prof. Sarjiya (Universitas Gadjah Mada, Indonesia)
 - Ioannis Pappis (SE4ALL)
-
 
 ### Community Management
 
@@ -45,7 +45,7 @@ Contributions invited from:
 
 - Annual OSeMOSYS publication
 - Quality assessment & pre-publication review
-- Publications: Peer reviewed publications, High profile international reports
+- Publications: Peer-reviewed publications, High profile international reports
 - Data Licensing and Copyright issues
 
 ### Future pathways for the tool
@@ -55,6 +55,6 @@ Contributions invited from:
 
 ## Participation details
 
-For participating in the steering committee please register for the webinar here.  If you can, you are welcome to register and join both sessions as we will cover different material in both (with a small review on topics for the new participants).
+For participating in the steering committee please register for the webinar [here](https://forms.gle/kurG29bayHXyKW6J9). 
 
-Email wusher[the at symbol]kth.se if you would like to attend.
+Email wusher[the at symbol]kth.se if you want to attend.
