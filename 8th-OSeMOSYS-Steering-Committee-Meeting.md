@@ -11,19 +11,18 @@ __Time:__ 13:00 Central European Summer Time
 Time | Topic
 ---|---
 13:00-13:10 | Welcome & overview of the topics to be discussed (Will Usher)
-13:10-14:00 | OSeMOSYS developments during 2020-2023 (Francesco Gardumi with wider contributions)
+13:10-14:00 | OSeMOSYS developments during 2020-2023 (Trevor Barnes with wider contributions)
 14:00-14:30 | Technical session: Management of the code, OEPs, Github (Will Usher)
 14:30-14:45 | Break
 14:45-15:15 | Community Management (Will Usher)
 15:15-15:45 | Organization of Processes and Resources (Will Usher)
-15:45-16:15 | Academic Excellence & Open issues (Francesco Gardumi & Trevor Barnes)
+15:45-16:15 | Academic Excellence & Open issues (Will Usher)
 16:15-17:00 | Open discussion: Future pathways for the tool (Will Usher)
 
 ### OSeMOSYS Developments
 
 Contributions invited from:
 
-- Francesco Gardumi (KTH)
 - Tom Alfstad (UN DESA)
 - Trevor Barnes (SFU)
 - Fernando Plazas ()
