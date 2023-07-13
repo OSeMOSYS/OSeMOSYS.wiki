@@ -1,6 +1,6 @@
 ## Welcome!
 
-The division of Energy Systems at KTH is pleased to announce that the OSeMOSYS Steering Committee will be held on 13th July 2023. The committee will discuss and decide upon critical issues related to management and future development of the tool. Please find the agenda and registration link below.
+The division of Energy Systems at KTH, Climate Compatible Growth project and ICTP Summer School on Sustainable Development is pleased to announce that the OSeMOSYS Steering Committee will be held on 13th July 2023 at ICTP, Italy and online. The committee will discuss and decide upon critical issues related to management and future development of the tool. Please find the agenda and registration link below.
 
 __Date:__ Thursday 13th July 2023
 
