@@ -15,8 +15,9 @@ Time | Topic
 14:00-14:30 | Technical session: Management of the code, OEPs, Github (Will Usher)
 14:30-14:45 | Break
 14:45-15:15 | Community Management (Will Usher)
-15:15-15:45 | Organization of Processes and Resources (Will Usher)
-15:45-16:15 | Academic Excellence & Open issues (Will Usher)
+15:15-15:40 | Organization of Processes and Resources (Will Usher)
+15:40-15:50 | Break
+15:50-16:15 | Academic Excellence & Open issues (Will Usher)
 16:15-17:00 | Open discussion: Future pathways for the tool (Will Usher)
 
 ### OSeMOSYS Developments
