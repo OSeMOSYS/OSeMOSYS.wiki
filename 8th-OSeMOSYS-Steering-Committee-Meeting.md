@@ -11,7 +11,7 @@ __Time:__ 13:00 Central European Summer Time
 Time | Topic
 ---|---
 13:00-13:10 | Welcome & overview of the topics to be discussed (Will Usher)
-13:10-14:00 | OSeMOSYS developments during 2020-2023 (Trevor Barnes with wider contributions)
+13:10-14:00 | OSeMOSYS developments during 2022-2023 (Trevor Barnes with wider contributions)
 14:00-14:30 | Technical session: Management of the code, OEPs, Github (Will Usher)
 14:30-14:45 | Break
 14:45-15:15 | Community Management (Will Usher)
@@ -29,6 +29,7 @@ Contributions invited from:
 - Fernando Plazas ()
 - Prof. Sarjiya (Universitas Gadjah Mada, Indonesia)
 - Ioannis Pappis (SE4ALL)
+- and others...
 
 ### Community Management
 
